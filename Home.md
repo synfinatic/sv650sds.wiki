@@ -5,13 +5,13 @@ Documenting everything I can find out about Suzuki Diagnostics System (SDS) for 
 ## Technical Specs
 Documenting the SDS protocol
 
- * [Conversions](pds_file.md)
+ * [Conversions](pds_file)
 
 ## Notes
 A local copy of important information that I have either found online or discovered on my own.
 
- * [Using the ELM327 to talk to the SDS](elm327.md)
- * [Suzuki VStrom 650 Decode](vstrom_k8.md)
+ * [Using the ELM327 to talk to the SDS](elm327)
+ * [Suzuki VStrom 650 Decode](vstrom_k8)
 
 ## External Resources
 
