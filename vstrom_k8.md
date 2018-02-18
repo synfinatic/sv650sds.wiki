@@ -1,5 +1,5 @@
 Partial decode for Suzuki VStrom 2008
-
+```
 80
 F1
 12
@@ -57,7 +57,7 @@ FF // mode ABC
 FF
 FF
 A7 // checksum
-
+```
 
 ### Formulas 
 
